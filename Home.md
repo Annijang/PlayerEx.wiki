@@ -6,7 +6,7 @@
 
 * 将本模组的内容添加到自己的项目中。
 * 在计分板里使用本模组的接口。
-* TextPlaceholderAPI和占位符。
+* 文本占位符API（TextPlaceholderAPI）。
 * 常见问题、游戏示例、部分教程。
 * API的内容和使用方式（由于我不会Java，所以本内容无效）
 
