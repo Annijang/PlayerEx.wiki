@@ -44,6 +44,43 @@ dependencies {
     modImplementation "curse.maven:playerex-409221:<fileId>"
 }
 ````
-**注意：本模组有多个依赖模组，所以必须使用`this.build.gradle`适用。**
+**注意：本模组有多个依赖模组，所以必须使用`this.build.gradle`适应。**
+# 模组前置依赖
+如果想流畅地使用本模组，需要安装以下前置：
 
+* [Fabric API](https://github.com/FabricMC/fabric)(必装) Fabric模组的通用模组前置。
+* [Data Attributes](https://github.com/CleverNucleus/Data-Attributes)(必装) 提供本模组的属性系统和属性的自定义功能。 
+* [Cardinal Components API](https://github.com/OnyxStudios/Cardinal-Components-API) 一个jar-in-jar的依赖项，提供玩家的属性修改功能。
+* [Cloth Config API](https://github.com/shedaniel/cloth-config) 提供自定义设置功能。
+* [Offline Player Cache](https://github.com/CleverNucleus/Offline-Player-Cache) 一个jar-in-jar的依赖项，为TextPlaceholderAPI提供玩家数据。
+* [Text Placeholder API](https://github.com/Patbox/TextPlaceholderAPI) 一个jar-in-jar的依赖项，提供文本占位符，即用于计分板的功能。
+* [exp4j](https://www.objecthunter.net/exp4j/) 一个jar-in-jar的依赖项，提供分级配置的功能，用于分析数据。
 
+````
+repositories {
+	mavenCentral()
+	maven {
+		name = "Ladysnake"
+		url = "https://ladysnake.jfrog.io/artifactory/mods"
+	}
+	maven {
+		name = "Shedaniel"
+		url = "https://maven.shedaniel.me/"
+	}
+	maven {
+		name = "TerraformersMC"
+		url = "https://maven.terraformersmc.com"
+	}
+	maven {
+		name = "Nucleoid"
+		url = "https://maven.nucleoid.xyz/"
+	}
+	maven {
+		name = "Modrinth"
+		url = "https://api.modrinth.com/maven"
+		content {
+			includeGroup "maven.modrinth"
+		}
+	}
+}
+````
